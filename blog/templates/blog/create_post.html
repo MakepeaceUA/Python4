@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Создание поста</title>
+</head>
+<body>
+    <div style="max-width: 600px; margin: 50px auto;">
+        <h1>Создать новый пост</h1>
+        
+        <form method="POST">
+            {% csrf_token %} 
+            {{ form.as_p }} 
+            <button type="submit">Опубликовать</button>
+        </form>
+    </div>
+</body>
+</html>
